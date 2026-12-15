@@ -1,3 +1,15 @@
 {
-  "issues": []
+  "issues": [
+    {
+      "id": 1,
+      "github_issue_number": 1,
+      "title": "[v1] Implement new_product: Build an equipment loan desk that approves requests up ",
+      "body": "Order `ord-111` (Run `run-101`):\n\nBuild an equipment loan desk that approves requests up to $300 for 14 days, escalates anything above $300 to #it-ops, and runs daily overdue checks.\n\nFeedback: Initial build",
+      "status": "open",
+      "labels": [
+        "new_product",
+        "v1"
+      ]
+    }
+  ]
 }
